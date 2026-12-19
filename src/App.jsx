@@ -53,7 +53,7 @@ export default function App() {
         {/* 04. The Problem */}
         <Problem />
 
-        {/* 05. How SentinelX Works & Interactive Product Demo */}
+        {/* 05. How Ciphward Works & Interactive Product Demo */}
         <HowItWorks />
 
         {/* 06. Core Platform Capabilities */}
@@ -67,7 +67,7 @@ export default function App() {
           <IntelligenceEngine />
         </ErrorBoundary>
 
-        {/* 09. Who SentinelX Is For */}
+        {/* 09. Who Ciphward Is For */}
         <Audience onOpenEarlyAccess={handleOpenEarlyAccess} />
 
         {/* 10. Testimonials */}
@@ -76,7 +76,7 @@ export default function App() {
         {/* 11. Integrations & Ecosystem */}
         <Integrations />
 
-        {/* 12. Team Section - Meet the Minds Behind SentinelX */}
+        {/* 12. Team Section - Meet the Minds Behind Ciphward */}
         <Team />
 
         {/* 14. Early Access Application Form */}

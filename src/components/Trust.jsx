@@ -44,7 +44,7 @@ export function Trust() {
           </h2>
 
           <p className="text-base sm:text-lg text-[#929EAE] leading-relaxed">
-            A cybersecurity platform must demonstrate strong security practices itself. SentinelX is designed with privacy, access control and operational reliability as core engineering requirements.
+            A cybersecurity platform must demonstrate strong security practices itself. Ciphward is designed with privacy, access control and operational reliability as core engineering requirements.
           </p>
         </div>
 
@@ -87,7 +87,7 @@ export function Trust() {
           <div className="lg:col-span-5 relative min-h-[300px] border-b lg:border-b-0 lg:border-r border-[#243044] overflow-hidden">
             <img
               src={infraNodesImg}
-              alt="SentinelX Security Architecture & Infrastructure Telemetry"
+              alt="Ciphward Security Architecture & Infrastructure Telemetry"
               className="w-full h-full object-cover filter contrast-110 brightness-95"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-[#101622] via-transparent to-transparent lg:hidden"></div>
@@ -100,7 +100,7 @@ export function Trust() {
                 Architectural Security Controls
               </h3>
               <p className="text-xs sm:text-sm text-[#929EAE] mt-1 leading-relaxed">
-                SentinelX processes security signals without storing customer payload data or credentials. All telemetry pipelines are cryptographically authenticated.
+                Ciphward processes security signals without storing customer payload data or credentials. All telemetry pipelines are cryptographically authenticated.
               </p>
             </div>
 

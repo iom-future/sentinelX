@@ -36,7 +36,7 @@ export function Team() {
       id: 'amina',
       name: 'Amina Bello',
       role: 'Principal Systems Engineer',
-      bio: 'Distributed streaming systems expert architecting SentinelX lock-free SIMD event parsers and high-throughput Rust ingestion pipelines.',
+      bio: 'Distributed streaming systems expert architecting Ciphward lock-free SIMD event parsers and high-throughput Rust ingestion pipelines.',
       image: aminaImg,
       location: 'Kaduna, Nigeria'
     },
@@ -64,7 +64,7 @@ export function Team() {
         {/* Section Header */}
         <div className="max-w-3xl space-y-4">
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold font-heading text-[#F4F7FC] tracking-tight">
-            Meet the Minds Behind SentinelX.
+            Meet the Minds Behind Ciphward.
           </h2>
 
           <p className="text-base sm:text-lg text-[#929EAE] leading-relaxed">

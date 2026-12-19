@@ -47,7 +47,7 @@ export function DashboardPreview({ onOpenEarlyAccess }) {
           </h2>
 
           <p className="text-base sm:text-lg text-[#929EAE] leading-relaxed">
-            SentinelX connects application logs, authentication events, API gateways, and infrastructure signals into a clear architectural view that highlights genuine threats without alert fatigue.
+            Ciphward connects application logs, authentication events, API gateways, and infrastructure signals into a clear architectural view that highlights genuine threats without alert fatigue.
           </p>
         </div>
 
@@ -62,7 +62,7 @@ export function DashboardPreview({ onOpenEarlyAccess }) {
               <div className="relative w-full rounded-xl overflow-hidden border border-[#243044] shadow-2xl group">
                 <img
                   src={infrastructureNodesImg}
-                  alt="SentinelX Multi-Layer Cloud Infrastructure and Security Telemetry"
+                  alt="Ciphward Multi-Layer Cloud Infrastructure and Security Telemetry"
                   className="w-full h-auto object-cover transform transition-transform duration-700 group-hover:scale-105"
                 />
 

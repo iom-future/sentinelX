@@ -49,7 +49,7 @@ export function IntelligenceEngine() {
           </h2>
 
           <p className="text-base sm:text-lg text-[#929EAE] leading-relaxed">
-            SentinelX moves beyond isolated security alerts by helping teams understand relationships between events, systems and user activity.
+            Ciphward moves beyond isolated security alerts by helping teams understand relationships between events, systems and user activity.
           </p>
         </div>
 
@@ -106,7 +106,7 @@ export function IntelligenceEngine() {
               <div className="absolute inset-0 opacity-20 pointer-events-none">
                 <img
                   src={threatTopologyImg}
-                  alt="SentinelX Threat Topology"
+                  alt="Ciphward Threat Topology"
                   loading="lazy"
                   decoding="async"
                   className="w-full h-full object-cover filter contrast-125"

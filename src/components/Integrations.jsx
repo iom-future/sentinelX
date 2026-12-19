@@ -47,7 +47,7 @@ export function Integrations() {
           </h2>
 
           <p className="text-base sm:text-lg text-[#929EAE] leading-relaxed">
-            SentinelX complements existing developer and security infrastructure rather than forcing organizations to replace their entire technology stack.
+            Ciphward complements existing developer and security infrastructure rather than forcing organizations to replace their entire technology stack.
           </p>
         </div>
 

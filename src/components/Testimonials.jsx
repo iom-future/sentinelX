@@ -12,7 +12,7 @@ export function Testimonials() {
       company: 'Kovera Technologies',
       metric: '92% Fewer False Positives',
       quote:
-        'SentinelX gave our engineering organization visibility we did not think was possible without slowing down our deployment pipelines. The kernel probes integrate seamlessly into our Kubernetes clusters with zero measurable overhead.',
+        'Ciphward gave our engineering organization visibility we did not think was possible without slowing down our deployment pipelines. The kernel probes integrate seamlessly into our Kubernetes clusters with zero measurable overhead.',
       image: dapoImg
     },
     {
@@ -22,7 +22,7 @@ export function Testimonials() {
       company: 'Novastack Cloud',
       metric: '< 1ms Ingestion Latency',
       quote:
-        'Before SentinelX, incident investigations required manually stitching together logs across CloudTrail, APM tools, and edge gateways. Now our team sees the complete blast-radius forensic graph in milliseconds.',
+        'Before Ciphward, incident investigations required manually stitching together logs across CloudTrail, APM tools, and edge gateways. Now our team sees the complete blast-radius forensic graph in milliseconds.',
       image: sarahImg
     },
     {
@@ -32,7 +32,7 @@ export function Testimonials() {
       company: 'Cortexia Labs',
       metric: '20+ Hours Saved Weekly',
       quote:
-        'The developer experience is extraordinary. We treat security signals like first-class code telemetry, and SentinelX provides actionable alerts directly to our engineering workflows without false-alarm noise.',
+        'The developer experience is extraordinary. We treat security signals like first-class code telemetry, and Ciphward provides actionable alerts directly to our engineering workflows without false-alarm noise.',
       image: marcusImg
     }
   ];
@@ -47,7 +47,7 @@ export function Testimonials() {
           </h2>
 
           <p className="text-base sm:text-lg text-[#929EAE] leading-relaxed">
-            See how modern engineering and security teams eliminate alert fatigue and detect real threats in real time with SentinelX.
+            See how modern engineering and security teams eliminate alert fatigue and detect real threats in real time with Ciphward.
           </p>
         </div>
 

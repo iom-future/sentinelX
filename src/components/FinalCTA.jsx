@@ -40,7 +40,7 @@ export function FinalCTA({ onOpenEarlyAccess }) {
 
         {/* Supporting line */}
         <div className="pt-4 flex flex-col items-center gap-2 text-xs sm:text-sm font-mono text-[#929EAE]">
-          <p>SentinelX — Security intelligence for the systems that matter.</p>
+          <p>Ciphward — Security intelligence for the systems that matter.</p>
           <div className="flex flex-wrap items-center justify-center gap-2 text-[10px]">
             <span className="px-2 py-0.5 rounded bg-[#101622] border border-[#243044]">
               [UPTIME_GUARANTEE: 99.99%]

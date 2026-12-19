@@ -10,25 +10,25 @@ export function HowItWorks() {
       title: 'Connect',
       description: 'Integrate applications, APIs, authentication systems, cloud infrastructure and relevant security data sources across your environments.',
       image: connectImg,
-      alt: 'SentinelX Ingestion and API Gateway Connection'
+      alt: 'Ciphward Ingestion and API Gateway Connection'
     },
     {
       title: 'Observe',
       description: 'Collect and organize security events, system activity and infrastructure signals with zero performance overhead using lightweight kernel probes.',
       image: observeImg,
-      alt: 'SentinelX Event Observation and Stream Ingestion'
+      alt: 'Ciphward Event Observation and Stream Ingestion'
     },
     {
       title: 'Detect',
       description: 'Use analytics and AI-assisted analysis to identify unusual behaviour, suspicious authentication patterns and potential infrastructure vulnerabilities.',
       image: detectImg,
-      alt: 'SentinelX Anomaly Detection and Threat Classifier'
+      alt: 'Ciphward Anomaly Detection and Threat Classifier'
     },
     {
       title: 'Investigate',
       description: 'Bring related events together, understand their context, map incident blast radius and help security teams determine what requires action.',
       image: investigateImg,
-      alt: 'SentinelX Incident Investigation and Forensic Graph'
+      alt: 'Ciphward Incident Investigation and Forensic Graph'
     }
   ];
 
@@ -42,7 +42,7 @@ export function HowItWorks() {
           </h2>
 
           <p className="text-base sm:text-lg text-[#929EAE] leading-relaxed">
-            SentinelX connects relevant security information, analyzes system behaviour and helps teams investigate potential threats through one centralized platform.
+            Ciphward connects relevant security information, analyzes system behaviour and helps teams investigate potential threats through one centralized platform.
           </p>
         </div>
 

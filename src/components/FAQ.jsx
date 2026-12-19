@@ -38,7 +38,7 @@ export function FAQ() {
           </h2>
 
           <p className="text-base sm:text-lg text-[#929EAE] leading-relaxed">
-            Everything you need to know about SentinelX's technical architecture, integration models, and security principles.
+            Everything you need to know about Ciphward's technical architecture, integration models, and security principles.
           </p>
         </div>
 

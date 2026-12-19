@@ -56,7 +56,7 @@ export function DeveloperExperience({ onOpenEarlyAccess }) {
           </h2>
 
           <p className="text-base sm:text-lg text-[#929EAE] leading-relaxed">
-            Security tools should work with the systems developers already use. SentinelX is designed around an API-first architecture that allows engineering teams to integrate security intelligence into their applications and workflows.
+            Security tools should work with the systems developers already use. Ciphward is designed around an API-first architecture that allows engineering teams to integrate security intelligence into their applications and workflows.
           </p>
         </div>
 

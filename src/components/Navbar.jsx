@@ -103,27 +103,46 @@ export function Navbar({ onOpenEarlyAccess }) {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
           {/* Logo */}
           <a href="#" className="flex items-center gap-3 group">
-            {/* Custom Geometric Security Symbol */}
-            <div className="w-9 h-9 rounded-lg bg-[#101622] border border-[#243044] flex items-center justify-center group-hover:border-[#3978E8] transition-colors shadow-sm">
+            {/* Ciphward Hexagonal C-Ward & Cipher Key Emblem */}
+            <div
+              className="w-9 h-9 rounded-lg bg-[#101622] border border-[#243044] flex items-center justify-center group-hover:border-[#3978E8] transition-colors shadow-sm"
+              aria-hidden="true"
+            >
               <svg
-                className="w-5 h-5 text-[#3978E8] transition-transform duration-300 group-hover:scale-105"
+                className="w-5 h-5 transition-transform duration-300 group-hover:scale-105"
                 viewBox="0 0 24 24"
                 fill="none"
-                stroke="currentColor"
-                strokeWidth="1.8"
-                strokeLinecap="round"
-                strokeLinejoin="round"
+                xmlns="http://www.w3.org/2000/svg"
               >
-                {/* Minimal geometric shield with connected radar node */}
-                <polygon points="12 2 20 6.5 20 15.5 12 22 4 15.5 4 6.5" />
-                <circle cx="12" cy="12" r="3" className="fill-[#43D9C3]/20 stroke-[#43D9C3]" />
-                <line x1="12" y1="5" x2="12" y2="8" stroke="#43D9C3" strokeWidth="1.5" />
-                <line x1="12" y1="16" x2="12" y2="19" stroke="#43D9C3" strokeWidth="1.5" />
+                {/* Isometric Hexagonal "C" Ward Perimeter */}
+                <path
+                  d="M17.8 6.8L11.8 3.3L4.8 7.4V16.6L11.8 20.7L17.8 17.2"
+                  stroke="#3978E8"
+                  strokeWidth="2.1"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                />
+                {/* Cryptographic Cipher Core & Key Bit */}
+                <path
+                  d="M11.6 8.3L15.3 12L11.6 15.7L7.9 12Z"
+                  className="fill-[#43D9C3]/20"
+                  stroke="#43D9C3"
+                  strokeWidth="1.7"
+                  strokeLinejoin="round"
+                />
+                <path
+                  d="M15.3 12H20.1M18.1 12V14.3"
+                  stroke="#43D9C3"
+                  strokeWidth="1.7"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                />
+                <circle cx="11.6" cy="12" r="1.15" fill="#F4F7FC" />
               </svg>
             </div>
 
-            <span className="font-heading font-bold text-lg tracking-wider text-[#F4F7FC]">
-              SENTINEL<span className="text-[#3978E8]">X</span>
+            <span className="font-heading font-bold text-lg tracking-tight text-[#F4F7FC]">
+              Ciph<span className="text-[#3978E8]">ward</span>
             </span>
           </a>
 

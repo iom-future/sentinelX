@@ -100,7 +100,7 @@ export function EarlyAccess() {
           </h2>
 
           <p className="text-base sm:text-lg text-[#929EAE] leading-relaxed max-w-2xl mx-auto">
-            SentinelX is inviting developers, engineering teams and security professionals to participate in its early access programme.
+            Ciphward is inviting developers, engineering teams and security professionals to participate in its early access programme.
             Help shape a security intelligence platform designed for the systems powering modern applications.
           </p>
         </div>
@@ -135,7 +135,7 @@ export function EarlyAccess() {
                     You're on our early access list.
                   </h3>
                   <p className="text-sm text-[#929EAE] leading-relaxed">
-                    Thanks for your interest in SentinelX. We'll be in touch with next steps.
+                    Thanks for your interest in Ciphward. We'll be in touch with next steps.
                   </p>
                 </div>
 
@@ -351,7 +351,7 @@ export function EarlyAccess() {
                 <div className="pt-4 border-t border-[#243044] flex flex-col sm:flex-row items-center justify-between gap-3 text-[10px] font-mono text-[#929EAE]">
                   <div className="flex items-center gap-1.5">
                     <Lock className="w-3.5 h-3.5 text-[#43D9C3]" />
-                    <span>SentinelX never asks for API keys, passwords or cluster credentials.</span>
+                    <span>Ciphward never asks for API keys, passwords or cluster credentials.</span>
                   </div>
                   <span>Privacy Notice: Data handled under strict enterprise confidentiality.</span>
                 </div>

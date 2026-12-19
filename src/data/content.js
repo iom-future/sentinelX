@@ -1,10 +1,10 @@
-// Complete structured content and excessive tags for SentinelX (without arbitrary card numberings)
+// Complete structured content and excessive tags for Ciphward (without arbitrary card numberings)
 
 export const ANNOUNCEMENT = {
   version: "v2.4.8-RELEASE",
   tag: "SYS_UPDATE",
   latency: "< 0.8ms",
-  title: "SentinelX eBPF Autonomous Pipeline Engine v2.4 Live",
+  title: "Ciphward eBPF Autonomous Pipeline Engine v2.4 Live",
   cta: "View Changelog",
 };
 
@@ -426,7 +426,7 @@ export const DEV_FEATURES = [
     id: "DEV-CLI",
     title: "CLI Tools",
     icon: "Terminal",
-    desc: "First-class `sentinelx` command-line utility for local development testing, policy linting, and CI/CD gates.",
+    desc: "First-class `ciphward` command-line utility for local development testing, policy linting, and CI/CD gates.",
     tags: ["BINARY_STATIC", "CI_CD_READY", "STDOUT_NDJSON", "SHELL_AUTOCOMPLETE"],
   },
   {
@@ -451,25 +451,25 @@ export const CODE_EXAMPLES = {
     tab: "Node.js SDK",
     ext: "index.ts",
     runtime: "Node 20+ / Bun / Deno",
-    tags: ["@sentinelx/sdk", "v2.4.0", "ASYNC/AWAIT", "TYPESAFE", "ZERO_DEPS"],
-    code: `import SentinelX from "@sentinelx/sdk";
+    tags: ["@ciphward/sdk", "v2.4.0", "ASYNC/AWAIT", "TYPESAFE", "ZERO_DEPS"],
+    code: `import Ciphward from "@ciphward/sdk";
 
-// Initialize SentinelX telemetry client with least-privilege token
-const sentinel = new SentinelX({
-  apiKey: process.env.SENTINELX_API_KEY,
+// Initialize Ciphward telemetry client with least-privilege token
+const ciphward = new Ciphward({
+  apiKey: process.env.CIPHWARD_API_KEY,
   environment: "production",
   clusterId: "us-east-prod-k8s",
   telemetryMode: "realtime"
 });
 
 // Query active security anomalies across microservices
-const events = await sentinel.security.events.list({
+const events = await ciphward.security.events.list({
   severity: "high",
   limit: 10,
   includeContext: true
 });
 
-console.log(\`[SentinelX] Ingested \${events.data.length} high-severity anomalies\`);
+console.log(\`[Ciphward] Ingested \${events.data.length} high-severity anomalies\`);
 for (const event of events.data) {
   console.log(\`-> [\${event.id}] \${event.classification} | Score: \${event.riskScore}\`);
 }`,
@@ -477,15 +477,15 @@ for (const event of events.data) {
   python: {
     language: "Python",
     tab: "Python SDK",
-    ext: "sentinel_monitor.py",
+    ext: "ciphward_monitor.py",
     runtime: "Python 3.10+",
-    tags: ["sentinelx-py", "v2.4.0", "PAGINATED", "ASYNCIO_READY", "PEP-561"],
-    code: `from sentinelx import SentinelXClient
+    tags: ["ciphward-py", "v2.4.0", "PAGINATED", "ASYNCIO_READY", "PEP-561"],
+    code: `from ciphward import CiphwardClient
 import os
 
 # Initialize client using environment credentials
-client = SentinelXClient(
-    api_key=os.environ["SENTINELX_API_KEY"],
+client = CiphwardClient(
+    api_key=os.environ["CIPHWARD_API_KEY"],
     region="us-east-1",
     timeout_seconds=5.0
 )
@@ -508,10 +508,10 @@ for anomaly in anomalies:
     ext: "request.sh",
     runtime: "HTTP/1.1 / HTTP/2",
     tags: ["REST_ENDPOINT", "BEARER_AUTH", "TLS_1.3", "STRICT_JSON", "ETAG_CACHE"],
-    code: `curl -X POST "https://api.sentinelx.security/v1/events/search" \\
-  -H "Authorization: Bearer $SENTINELX_API_KEY" \\
+    code: `curl -X POST "https://api.ciphward.security/v1/events/search" \\
+  -H "Authorization: Bearer $CIPHWARD_API_KEY" \\
   -H "Content-Type: application/json" \\
-  -H "X-SentinelX-Environment: production" \\
+  -H "X-Ciphward-Environment: production" \\
   -d '{
     "severity": ["high", "critical"],
     "timeframe": "last_1h",
@@ -524,32 +524,32 @@ for anomaly in anomalies:
     tab: "Go SDK",
     ext: "main.go",
     runtime: "Go 1.22+",
-    tags: ["go.sentinelx.dev", "v2.4.0", "CONTEXT_AWARE", "ZERO_ALLOC", "CONCURRENCY"],
+    tags: ["go.ciphward.dev", "v2.4.0", "CONTEXT_AWARE", "ZERO_ALLOC", "CONCURRENCY"],
     code: `package main
 
 import (
 	"context"
 	"fmt"
 	"os"
-	"github.com/sentinelx/sentinelx-go"
+	"github.com/ciphward/ciphward-go"
 )
 
 func main() {
 	ctx := context.Background()
-	client, err := sentinelx.NewClient(os.Getenv("SENTINELX_API_KEY"))
+	client, err := ciphward.NewClient(os.Getenv("CIPHWARD_API_KEY"))
 	if err != nil {
 		panic(err)
 	}
 
-	stream, err := client.Events.Subscribe(ctx, &sentinelx.Filter{
-		Severity: sentinelx.SeverityHigh,
+	stream, err := client.Events.Subscribe(ctx, &ciphward.Filter{
+		Severity: ciphward.SeverityHigh,
 	})
 	if err != nil {
 		panic(err)
 	}
 
 	for evt := range stream.Events() {
-		fmt.Printf("[SENTINELX] %s | Threat: %s\\n", evt.ID, evt.Summary)
+		fmt.Printf("[CIPHWARD] %s | Threat: %s\\n", evt.ID, evt.Summary)
 	}
 }`,
   },
@@ -801,43 +801,43 @@ export const TRUST_PRINCIPLES = [
 
 export const FAQS = [
   {
-    q: "What is SentinelX?",
-    a: "SentinelX is an AI-powered cybersecurity intelligence platform that helps engineering and security teams monitor activity, identify suspicious behaviour and investigate potential threats across their applications and digital infrastructure.",
+    q: "What is Ciphward?",
+    a: "Ciphward is an AI-powered cybersecurity intelligence platform that helps engineering and security teams monitor activity, identify suspicious behaviour and investigate potential threats across their applications and digital infrastructure.",
     category: "General",
     tags: ["PLATFORM", "OVERVIEW", "SECURITY_CORE"],
   },
   {
-    q: "Is SentinelX an antivirus?",
-    a: "No. SentinelX is designed as a security monitoring and intelligence platform for applications, APIs and infrastructure — not an endpoint antivirus application.",
+    q: "Is Ciphward an antivirus?",
+    a: "No. Ciphward is designed as a security monitoring and intelligence platform for applications, APIs and infrastructure — not an endpoint antivirus application.",
     category: "Architecture",
     tags: ["POSITIONING", "NOT_ANTIVIRUS", "INFRA_LAYER"],
   },
   {
-    q: "Does SentinelX support API monitoring?",
+    q: "Does Ciphward support API monitoring?",
     a: "API monitoring is a core product direction. The actual supported integrations and monitoring capabilities include HTTP/REST, gRPC inspection, and anomaly detection across authentication headers and rate patterns.",
     category: "Monitoring",
     tags: ["API_SECURITY", "L7_MONITORING", "RATE_ANOMALY"],
   },
   {
-    q: "Does SentinelX replace existing security tools?",
+    q: "Does Ciphward replace existing security tools?",
     a: "No. Its intended role is to complement existing security and infrastructure tools (such as SIEMs, WAFs, and APM tools) by providing additional visibility, behavioral correlation, and automated investigation capabilities.",
     category: "Integrations",
     tags: ["COEXISTENCE", "SIEM_COMPLEMENT", "DATA_LAYER"],
   },
   {
-    q: "How does AI help SentinelX?",
+    q: "How does AI help Ciphward?",
     a: "AI-assisted analysis can help identify unusual patterns, organize security events and provide contextual investigation support. Security findings still require appropriate validation and human oversight.",
     category: "AI Engine",
     tags: ["ML_INFERENCE", "EXPLAINABILITY", "HUMAN_LOOP"],
   },
   {
-    q: "Who should use SentinelX?",
+    q: "Who should use Ciphward?",
     a: "Developers, SaaS companies, security engineers, cloud infrastructure teams and organizations responsible for application security.",
     category: "Audience",
     tags: ["TARGET_USERS", "ENGINEERING_TEAMS", "ENTERPRISE"],
   },
   {
-    q: "Can I integrate SentinelX into my application?",
+    q: "Can I integrate Ciphward into my application?",
     a: "The platform is designed around developer-friendly integrations, including APIs and webhooks. Supported SDKs for Node.js, Python, and Go are part of our roadmap.",
     category: "Developers",
     tags: ["SDK_SUPPORT", "REST_API", "OPEN_STANDARDS"],

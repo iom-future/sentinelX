@@ -40,7 +40,7 @@ export function Audience({ onOpenEarlyAccess }) {
           </h2>
 
           <p className="text-base sm:text-lg text-[#929EAE] leading-relaxed">
-            Whether you are shipping code to staging, scaling multi-tenant databases, or protecting enterprise workloads, SentinelX provides native security intelligence tailored to your operational layer.
+            Whether you are shipping code to staging, scaling multi-tenant databases, or protecting enterprise workloads, Ciphward provides native security intelligence tailored to your operational layer.
           </p>
         </div>
 

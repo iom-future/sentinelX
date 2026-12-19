@@ -40,7 +40,7 @@ export function EarlyAccessModal({ isOpen, onClose, mode = 'early-access' }) {
           <div className="flex items-center gap-2 text-xs font-mono text-[#F4F7FC]">
             <Shield className="w-4 h-4 text-[#3978E8]" />
             <span className="font-semibold">
-              {mode === 'sign-in' ? 'SENTINELX // CONSOLE AUTHENTICATION' : 'SENTINELX // EARLY ACCESS DISPATCH'}
+              {mode === 'sign-in' ? 'CIPHWARD // CONSOLE AUTHENTICATION' : 'CIPHWARD // EARLY ACCESS DISPATCH'}
             </span>
           </div>
           <button
@@ -117,7 +117,7 @@ export function EarlyAccessModal({ isOpen, onClose, mode = 'early-access' }) {
                 You're on our early access list.
               </h3>
               <p className="text-xs text-[#929EAE] leading-relaxed max-w-sm mx-auto">
-                Thanks for your interest in SentinelX. We'll be in touch with next steps as pilot cohorts open.
+                Thanks for your interest in Ciphward. We'll be in touch with next steps as pilot cohorts open.
               </p>
               <button
                 onClick={onClose}
@@ -137,7 +137,7 @@ export function EarlyAccessModal({ isOpen, onClose, mode = 'early-access' }) {
                   Request Priority Early Access
                 </h3>
                 <p className="text-xs text-[#929EAE]">
-                  Join engineering teams using SentinelX to detect and investigate threats.
+                  Join engineering teams using Ciphward to detect and investigate threats.
                 </p>
               </div>
 
