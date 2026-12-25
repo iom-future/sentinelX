@@ -10,7 +10,7 @@ export function Team() {
   const teamMembers = [
     {
       id: 'babatunde',
-      name: 'Dr. Babatunde Adeyemi',
+      name: 'Dr. Emmanuel Obonyilo',
       role: 'Co-Founder & CEO',
       bio: 'Ex-Staff Security Architect with a PhD in Distributed Systems. Led enterprise cloud defense across large-scale African and global fintech infrastructures.',
       image: babatundeImg,
